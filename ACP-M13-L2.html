@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> ACP-Calculation using Function</title>
+</head>
+
+<body>
+    <button onclick="add(10,20)">Add</button>
+    <button onclick="sub(40,20)">Sub</button>
+    <button onclick="mul(4,50)">Multipliocation</button>
+    <p id="result1"></p>
+    <p id="result2"></p>
+    <p id="result3"></p>
+    <script>
+        function add(a, b) {
+            var result1 = a + b;
+            document.getElementById("result1").innerHTML = "Addition="+ result1;
+        }
+        function sub(x, y) {
+            var result2 = x-y;
+            document.getElementById("result2").innerHTML = "Subtraction=" +result2;
+        }
+      function mul(x, y) {
+            var result3 = x * y;
+            document.getElementById("result3").innerHTML = "Product=" + result3;
+        }
+    </script>
+</body>
+
+</html>

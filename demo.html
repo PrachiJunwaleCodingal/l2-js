@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Local Parameters</h1>
+    <button type="button" onclick="f1()"> button </button>
+    <p id="d1"></p>
+    <p id="d2"></p>
+
+    <script>
+        var n1=10
+        function f1(){
+            var n2=5
+            sum=n1+n2
+            document.getElementById("d1").innerHTML="sum:"+sum
+
+           
+        }
+        document.getElementById("d2").innerHTML="Num1="+n1
+        document.getElementById("d2").innerHTML = "Num2=" + n2
+    </script>
+</body>
+</html>
